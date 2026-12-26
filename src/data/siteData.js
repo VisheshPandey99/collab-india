@@ -5,7 +5,7 @@ export const COMMUNITY_LINKS = {
   youtube: 'https://youtu.be/LrbLeQM0NZo',
   whatsapp: 'https://wa.me/917520462390',
   whatsappDisplay: '+91 75204 62390',
-  email: 'hello@collabindia.example', // Replace with official business email
+  email: 'collabindia.in01@gmail.com',
 };
 
 // Corporate website main navigation

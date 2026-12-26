@@ -578,7 +578,7 @@ export default function HomePage() {
                   </span>
                   <div className="min-w-0">
                     <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">
-                      Email (Placeholder)
+                      Email
                     </p>
                     <p className="font-semibold text-slate-900 dark:text-white truncate">
                       {COMMUNITY_LINKS.email}

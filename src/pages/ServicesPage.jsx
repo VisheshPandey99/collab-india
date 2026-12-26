@@ -186,7 +186,7 @@ export default function ServicesPage() {
               </p>
 
               <div className="mt-6 space-y-3 rounded-2xl border border-violet-200/80 bg-white/90 text-slate-600 dark:border-white/10 dark:bg-[#0d122f]/80 dark:text-slate-300 p-5 text-sm shadow-sm">
-                <p className="font-semibold text-slate-900 dark:text-white">Direct Email (Placeholder)</p>
+                <p className="font-semibold text-slate-900 dark:text-white">Direct Email</p>
                 <a
                   href={`mailto:${COMMUNITY_LINKS.email}`}
                   className="text-sky-700 hover:text-sky-800 dark:text-sky-300 dark:hover:text-sky-200 transition break-all"

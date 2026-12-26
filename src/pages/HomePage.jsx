@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import {
   ArrowRight,
   Award,
@@ -148,14 +149,13 @@ export default function HomePage() {
 
               <HeroReveal delay={0.26}>
                 <div className="mt-8 flex flex-wrap gap-3.5">
-                  <button
-                    type="button"
-                    onClick={() => scrollToSection('contact')}
-                    className="btn-green-glow inline-flex items-center gap-2 rounded-2xl px-6 py-3.5 font-display text-sm sm:text-base font-extrabold text-[#052e16] transition hover:-translate-y-0.5 cursor-pointer"
+                  <Link
+                    to="/student-hub"
+                    className="btn-green-glow inline-flex items-center gap-2 rounded-2xl px-6 py-3.5 font-display text-sm sm:text-base font-extrabold text-[#052e16] transition hover:-translate-y-0.5"
                   >
                     <span>Let&apos;s Grow Your Brand</span>
                     <ArrowRight className="h-4 w-4" strokeWidth={2.5} />
-                  </button>
+                  </Link>
                   <button
                     type="button"
                     onClick={() => scrollToSection('our-services')}

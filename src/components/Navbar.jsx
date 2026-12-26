@@ -108,6 +108,17 @@ export default function Navbar({ variant = 'corporate' }) {
         <nav className="hidden lg:flex items-center gap-1" aria-label="Primary">
           {!isStudent
             ? CORPORATE_NAV_LINKS.map((item) => {
+                if (!item.isAnchor) {
+                  return (
+                    <NavLink
+                      key={item.label}
+                      to={item.to}
+                      className="relative px-4 py-2 text-sm font-semibold text-slate-600 hover:text-slate-950 hover:bg-violet-500/10 dark:text-slate-200/80 dark:hover:text-white dark:hover:bg-white/[0.06] transition-colors rounded-lg"
+                    >
+                      <span>{item.label}</span>
+                    </NavLink>
+                  );
+                }
                 const isActive = pathname === '/' && activeSection === item.sectionId;
                 return (
                   <a
@@ -223,6 +234,18 @@ export default function Navbar({ variant = 'corporate' }) {
             <div className="mx-auto max-w-7xl space-y-1.5 px-4 py-4 sm:px-6">
               {!isStudent
                 ? CORPORATE_NAV_LINKS.map((item) => {
+                    if (!item.isAnchor) {
+                      return (
+                        <NavLink
+                          key={item.label}
+                          to={item.to}
+                          onClick={() => setOpen(false)}
+                          className="block rounded-xl px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-violet-50 hover:text-slate-950 dark:text-slate-200 dark:hover:bg-white/10 dark:hover:text-white transition"
+                        >
+                          {item.label}
+                        </NavLink>
+                      );
+                    }
                     const isActive = pathname === '/' && activeSection === item.sectionId;
                     return (
                       <a

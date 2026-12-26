@@ -9,12 +9,13 @@ export const COMMUNITY_LINKS = {
   email: 'hello@collabindia.example', // Replace with official business email
 };
 
-// Corporate website main navigation (strictly 4 links, smooth anchor scrolling on Home)
+// Corporate website main navigation
 export const CORPORATE_NAV_LINKS = [
   { label: 'Home', to: '/#top', sectionId: 'top', isAnchor: true },
   { label: 'Client Services', to: '/#client-services', sectionId: 'client-services', isAnchor: true },
   { label: 'Our Services', to: '/#our-services', sectionId: 'our-services', isAnchor: true },
   { label: 'Contact Us', to: '/#contact', sectionId: 'contact', isAnchor: true },
+  { label: 'Refer', to: '/student-hub', isAnchor: false },
 ];
 
 // Independent student platform navigation (only rendered on separate student routes)

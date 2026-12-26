@@ -1,11 +1,10 @@
-// Central site configuration, corporate navigation, and honest placeholder content.
-// Replace social URLs, verified metrics, founder details, and client assets before production launch.
+// Central site configuration, verified Collab India portfolio data (Est. 2019), and student community config.
 
 export const COMMUNITY_LINKS = {
   telegram: 'https://t.me/collabindia',
   youtube: 'https://youtu.be/LrbLeQM0NZo',
-  whatsapp: 'https://wa.me/919576710977',
-  whatsappDisplay: '+91 95767 10977',
+  whatsapp: 'https://wa.me/917520462390',
+  whatsappDisplay: '+91 75204 62390',
   email: 'hello@collabindia.example', // Replace with official business email
 };
 
@@ -25,174 +24,362 @@ export const STUDENT_NAV_LINKS = [
   { label: 'FAQs', to: '#faqs', isAnchor: true },
 ];
 
-// Backwards-compatible alias for any standalone references
 export const NAV_LINKS = CORPORATE_NAV_LINKS;
 
-// Corporate Home — Section 2: Founder Introduction (no fabricated name or photo)
+// Verified Founder & CEO details (from official Collab India Portfolio PDF)
 export const FOUNDER_INFO = {
   badge: 'About the Founder',
-  name: 'Founder & Lead Strategist',
-  role: 'Collab India',
-  headline: 'Built on Trust, Transparency & Real Brand Growth',
+  name: 'Banti Kumar',
+  role: 'Founder & CEO — Collab India',
+  meta: 'Collab India · Est. 2019 · India & Dubai',
+  headline: 'Leading Reputation Management Since 2019',
   intro:
-    'Collab India was started with a simple observation: growing brands often struggle to earn authentic attention, credible online feedback, and consistent digital visibility without losing trust with their audience.',
+    "The Founder & CEO of Collab India — one of India's most trusted Reputation Management agencies. Since 2019, Banti Kumar has personally architected and executed 250+ brand campaigns across Gaming, Finance, Fashion, EdTech, Short Video and Social Media — delivering over 1 Million verified reviews and engagements for leading brands across India and Dubai.",
   vision:
-    'Our vision is to bridge ambitious businesses with structured, ethical growth campaigns — combining reputation management, creator collaborations, and audience-first execution so every brand can scale with confidence.',
+    'His strategic vision, deep industry knowledge, and relentless commitment to results have made Collab India the go-to partner for brands that demand nothing but excellence.',
   approach:
-    'Rather than chasing short-term vanity metrics, we focus on understanding each brand’s real goals, designing clear strategies, and delivering honest, brand-safe execution that builds long-term equity.',
+    'Gaming · Finance · Fashion · EdTech · Short Video · Social Media · India & Dubai',
   pillars: [
-    'Brand-first strategic thinking',
-    'Ethical, guideline-aware campaigns',
-    'Transparent communication at every stage',
+    'Visionary leader — builds lasting brand reputations, not just short-term numbers',
+    '7+ years mastering Gaming, Finance, Fashion, EdTech & Short Video verticals',
+    'Personally delivered 1M+ reviews and millions of social media engagements',
+    'Runs 25+ simultaneous campaigns — zero delays, zero compromises, always on time',
+    'Expert in profile management, influencer campaigns & brand reputation recovery',
+    'Trusted by 250+ brands — Indian startups to global luxury brands in Dubai',
   ],
 };
 
-// Corporate Home — Section 3: Our Impact (placeholder values — replace with verified figures)
+// Verified Impact Metrics (Page 1 of Collab India Portfolio PDF)
 export const IMPACT_STATS = [
   {
+    id: 'experience',
+    value: '7+',
+    label: 'Years Experience',
+    icon: 'award',
+    color: 'from-sky-400 to-blue-600',
+  },
+  {
     id: 'brands',
-    value: 'XX+',
+    value: '250+',
     label: 'Brands Served',
     icon: 'building',
     color: 'from-violet-500 to-fuchsia-500',
   },
   {
-    id: 'experience',
-    value: 'X+ Yrs',
-    label: 'Experience',
-    icon: 'award',
-    color: 'from-sky-400 to-blue-600',
-  },
-  {
     id: 'active-campaigns',
-    value: 'XX+',
+    value: '25+',
     label: 'Active Campaigns',
     icon: 'zap',
     color: 'from-amber-400 to-orange-500',
   },
   {
-    id: 'projects',
-    value: 'XXX+',
-    label: 'Projects Completed',
+    id: 'reviews',
+    value: '1M+',
+    label: 'Reviews Delivered',
     icon: 'checkCircle',
     color: 'from-emerald-400 to-green-500',
   },
 ];
 
-export const IMPACT_HIGHLIGHTS = [
+// Real Case Studies — Before & After (Page 4 of Portfolio PDF)
+export const CASE_STUDIES = [
   {
-    title: 'Stronger Online Trust',
-    description: 'Helping businesses maintain credible, balanced brand sentiment across digital touchpoints.',
+    brand: 'Zilo',
+    category: 'Fashion App',
+    beforeRating: '3.9★',
+    beforeReviews: '229 reviews',
+    afterRating: '4.4★',
+    afterReviews: '752 reviews',
+    summary: '+0.5 Rating · +523 Reviews',
+    accent: 'from-lime-400 to-emerald-500',
   },
   {
-    title: 'Structured Campaign Delivery',
-    description: 'Clear briefs, milestone tracking, and proof-verified workflows from launch to wrap-up.',
+    brand: 'India Filings',
+    category: 'Business Platform',
+    beforeRating: '3.5★',
+    beforeReviews: '3,621 reviews',
+    afterRating: '4.6★',
+    afterReviews: '4,186 reviews',
+    summary: '+1.1 Rating · +565 Reviews',
+    accent: 'from-orange-400 to-emerald-500',
   },
   {
-    title: 'Multi-Channel Brand Reach',
-    description: 'Coordinating creators, digital placements, and engaged communities for cohesive launches.',
+    brand: 'Spare8',
+    category: 'Finance App',
+    beforeRating: '3.6★',
+    beforeReviews: '1,318 reviews',
+    afterRating: '4.0★',
+    afterReviews: '1,517 reviews',
+    summary: '+0.4 Rating · +199 Reviews',
+    accent: 'from-violet-500 to-indigo-600',
   },
   {
-    title: 'Long-Term Growth Focus',
-    description: 'Prioritizing sustainable brand visibility and genuine feedback over short-lived spikes.',
+    brand: 'A23 Rummy',
+    category: 'Gaming Platform',
+    beforeRating: '4.6★',
+    beforeReviews: '46,000 reviews',
+    afterRating: '4.2★',
+    afterReviews: '1,25,000 reviews',
+    summary: '+79,000 Reviews in ~1.2 Years',
+    accent: 'from-sky-500 to-blue-700',
   },
 ];
 
-// Corporate Home — Section 4: Client Services
+// Featured Brands & Full Client Roster (Page 5 of Portfolio PDF)
+export const FEATURED_CLIENTS = [
+  { name: 'A23 Rummy', category: 'Gaming' },
+  { name: 'Zilo', category: 'Fashion' },
+  { name: 'India Filings', category: 'Business' },
+  { name: 'VuSport', category: 'Sports' },
+  { name: 'Fantasy Akhada', category: 'Gaming' },
+  { name: 'Spare8', category: 'Finance' },
+];
+
+export const ALL_CLIENTS_LIST = [
+  'KreditBee',
+  'Big Basket',
+  'Credit Bhi',
+  'Ship Rocket',
+  'WhiteHat Junior',
+  'Dream Eleven',
+  'Josh App',
+  'Moj App',
+  'Snapdragon',
+  'Vigilantie (HDFC)',
+  'Slice',
+  'Riffs Perfumes (Dubai)',
+  'Kanaz Perfumes (India)',
+  'Sixer App',
+  'Hotstar',
+  '40+ more brands',
+];
+
+// Services Delivered — "What We Deliver — Across Every Platform" (Page 3 of Portfolio PDF)
 export const SERVICES_LIST = [
   {
-    id: 'orm',
-    title: 'Brand Reputation Management',
-    shortDescription:
-      'Build authentic digital trust by monitoring brand perception, encouraging honest customer feedback, and maintaining a credible online presence.',
-    icon: 'shieldCheck',
-    color: 'from-violet-500 to-purple-600',
-    details: [
-      'Brand sentiment monitoring across key marketplaces and public review platforms.',
-      'Ethical outreach workflows to gather authentic post-purchase customer feedback.',
-      'Structured response playbooks to resolve recurring product or service concerns quickly.',
-      'Periodic reputation summaries highlighting recurring customer themes and improvement areas.',
-    ],
-    idealFor: 'D2C brands, emerging startups, and service businesses strengthening buyer trust.',
-  },
-  {
     id: 'app-ratings',
+    step: '01',
+    tag: 'Core Service',
     title: 'App Ratings & Reviews',
     shortDescription:
-      'Help mobile apps gather genuine user testing, onboarding feedback, and transparent rating campaigns aligned with platform guidelines.',
+      'Play Store & iOS — up to 700 reviews/day. Rating maintained 3.5–5★. Our #1 specialty and strongest service.',
     icon: 'star',
     color: 'from-amber-400 to-orange-500',
     details: [
-      'Guided app trial campaigns targeting relevant digital user cohorts.',
-      'Actionable UX, bug, and onboarding feedback collected directly from real testers.',
-      'Transparent, guideline-aware outreach encouraging honest, experience-based reviews.',
-      'Campaign pacing designed to support healthy organic discovery over time.',
+      'Play Store & iOS review execution scaling up to 700 reviews/day.',
+      'Rating maintained consistently between 3.5★ and 5★.',
+      'Trusted across Gaming, Finance, Fashion, and Business platforms.',
+      'Dedicated pacing, monitoring, and transparent campaign delivery.',
     ],
-    idealFor: 'EdTech apps, fintech utilities, productivity tools, and consumer mobile apps.',
+    idealFor: 'Consumer mobile apps, Gaming, Fintech, EdTech, and D2C apps.',
   },
   {
-    id: 'influencer-marketing',
-    title: 'Influencer Marketing',
+    id: 'app-installs',
+    step: '02',
+    tag: 'Growth',
+    title: 'App Installs & ASO',
     shortDescription:
-      'Collaborate with relatable creators and micro-influencers to produce authentic short-form videos, reels, and product stories.',
-    icon: 'megaphone',
-    color: 'from-pink-500 to-rose-500',
-    details: [
-      'Curated shortlisting of nano and micro creators aligned with your product category.',
-      'Clear creative briefs covering hooks, deliverables, disclosure tags, and timelines.',
-      'End-to-end coordination from product dispatch to content approval and live posting.',
-      'Consolidated campaign links and deliverable tracking after rollout.',
-    ],
-    idealFor: 'Lifestyle, skincare, tech accessories, food, and youth-facing consumer brands.',
-  },
-  {
-    id: 'growth-campaigns',
-    title: 'Growth Campaigns & Brand Promotion',
-    shortDescription:
-      'Amplify product launches, seasonal offers, and awareness pushes with structured campaign planning designed for real audience engagement.',
-    icon: 'sparkles',
-    color: 'from-sky-500 to-blue-600',
-    details: [
-      'Multi-format launch pushes across announcements, creator content, and social placements.',
-      'Compelling campaign copy crafted for clarity, transparency, and audience relevance.',
-      'Coordinated drop scheduling around product launches, offers, and festive events.',
-      'Optional pairing with sampling or discovery-focused awareness initiatives.',
-    ],
-    idealFor: 'New product launches, festive offers, and direct-to-consumer awareness pushes.',
-  },
-  {
-    id: 'digital-visibility',
-    title: 'Digital Brand Visibility',
-    shortDescription:
-      'Plan practical, goal-driven digital strategies spanning content positioning, conversion-ready flows, and consistent brand discovery.',
+      'Real-device installs, keyword ranking, iOS & Android. Boost your Play Store visibility and rank fast.',
     icon: 'trendingUp',
     color: 'from-emerald-400 to-teal-500',
     details: [
-      'Channel strategy aligning content, social reach, and campaign landing pages.',
-      'Creative ideation for social posts, visual banners, and explainer scripts.',
-      'Funnel messaging optimization focused on readability and mobile user experience.',
-      'Transparent milestone reporting to refine future campaign iterations.',
+      'Real-device installs across Android and iOS platforms.',
+      'Targeted keyword ranking support to lift store discoverability.',
+      'Optimized pacing built for sustainable Play Store visibility.',
+      'Proven support for high-volume launch and seasonal pushes.',
     ],
-    idealFor: 'Growing brands looking for cohesive digital execution alongside outreach campaigns.',
+    idealFor: 'New app launches, short video platforms, and growing mobile utilities.',
   },
   {
-    id: 'community-growth',
-    title: 'Community Growth',
+    id: 'social-media',
+    step: '03',
+    tag: 'Social Media',
+    title: 'Instagram & YouTube',
     shortDescription:
-      'Design, launch, and nurture active digital communities built on clear rules, moderation, consistent engagement, and brand trust.',
+      'Followers, likes, comments, views, saves, watch time — authentic growth across all social platforms.',
+    icon: 'megaphone',
+    color: 'from-pink-500 to-rose-500',
+    details: [
+      'Comprehensive growth across followers, likes, comments, saves, and views.',
+      'YouTube watch time, engagement, and audience momentum campaigns.',
+      'Proven experience with luxury perfume, fashion, and tech brands.',
+      'Coordinated campaigns across India and Dubai markets.',
+    ],
+    idealFor: 'Luxury brands, D2C labels, creators, and consumer media platforms.',
+  },
+  {
+    id: 'telegram-engagement',
+    step: '04',
+    tag: 'Engagement',
+    title: 'Telegram & All Platforms',
+    shortDescription:
+      'Channel growth, members, upvotes, shares, reactions — every platform covered under one expert roof.',
+    icon: 'sparkles',
+    color: 'from-sky-500 to-blue-600',
+    details: [
+      'Telegram channel growth, active member outreach, and post reactions.',
+      'Cross-platform upvotes, shares, and engagement support.',
+      'Unified campaign coordination across all major digital channels.',
+      'Scalable execution tailored to campaign volume and timeline.',
+    ],
+    idealFor: 'Communities, product launches, media platforms, and digital brands.',
+  },
+  {
+    id: 'acquisition',
+    step: '05',
+    tag: 'Acquisition',
+    title: 'Signups, Leads & Users',
+    shortDescription:
+      'App registrations, referrals, lead gen for EdTech, Finance, Gaming and more real user acquisition.',
     icon: 'users',
     color: 'from-indigo-500 to-violet-600',
     details: [
-      'Community structure setup including welcome guides, rules, and onboarding assets.',
-      'Engagement routines such as announcements, FAQs, polls, and helpful updates.',
-      'Referral-friendly growth loops with clear verification and spam prevention.',
-      'Support workflows that keep member retention and long-term trust high.',
+      'Structured app registrations and referral-driven onboarding flows.',
+      'Targeted user acquisition for EdTech, Finance, and Gaming verticals.',
+      'Clear verification workflows ensuring genuine lead quality.',
+      'Thousands of registrations delivered for leading Indian brands.',
     ],
-    idealFor: 'Creator-led brands, D2C communities, EdTech cohorts, and ambassador programs.',
+    idealFor: 'EdTech, Fintech, Gaming, and high-growth digital startups.',
+  },
+  {
+    id: 'profile-influencer',
+    step: '06',
+    tag: 'Brand Strategy',
+    title: 'Profile & Influencer Mgmt',
+    shortDescription:
+      'Profile management, short video promos, influencer outreach & direct/indirect brand collaborations.',
+    icon: 'shieldCheck',
+    color: 'from-violet-500 to-purple-600',
+    details: [
+      'End-to-end profile management and brand reputation recovery.',
+      'Short video promos and curated influencer outreach campaigns.',
+      'Direct and indirect brand collaborations across India & Dubai.',
+      'Consistent brand voice protecting long-term digital equity.',
+    ],
+    idealFor: 'Brands strengthening reputation recovery, luxury positioning, and creator reach.',
   },
 ];
 
-// Corporate Home — Section 5: Our Services / How We Help Brands Grow (distinct capability & process view)
+// Industries We Have Mastered (Page 6 of Portfolio PDF)
+export const CLIENT_CATEGORIES = [
+  {
+    step: '01',
+    title: 'Gaming & Fantasy',
+    description:
+      'A23 Rummy, Fantasy Akhada, VuSport — 1M+ reviews delivered. Deep expertise in gaming audience dynamics and seasonal campaigns.',
+    tag: 'Expertise',
+  },
+  {
+    step: '02',
+    title: 'Finance & Fintech',
+    description:
+      'Spare8, KreditBee, India Filings, Slice — rating recovery and growth in the highly regulated fintech space.',
+    tag: 'Expertise',
+  },
+  {
+    step: '03',
+    title: 'Fashion & Lifestyle',
+    description:
+      'Zilo — transformed 3.9 → 4.4 rating with 523+ reviews. Play Store and Instagram reputation management for fashion brands.',
+    tag: 'Expertise',
+  },
+  {
+    step: '04',
+    title: 'EdTech & Education',
+    description:
+      "WhiteHat Junior, Sixer App — thousands of signups, registrations and user acquisition for India's top EdTech brands.",
+    tag: 'Expertise',
+  },
+  {
+    step: '05',
+    title: 'Short Video & Media',
+    description:
+      "Josh App, Moj App, Hotstar — installs, views, watch time and engagement for India's biggest short video platforms.",
+    tag: 'Expertise',
+  },
+  {
+    step: '06',
+    title: 'Perfume & Luxury Brands',
+    description:
+      'Riffs (Dubai) & Kanaz (India) — social media reputation management and Instagram growth for premium perfume brands.',
+    tag: 'Expertise',
+  },
+];
+
+// Our Journey — 7 Years of Excellence 2019 → 2026 (Page 7 of Portfolio PDF)
+export const JOURNEY_TIMELINE = [
+  {
+    year: '2019',
+    title: 'Starting Strong',
+    description:
+      'KreditBee (600–700 reviews/day · 1 Year) · Big Basket (100/day) · Ship Rocket (150/day) · First clients, first trust built',
+  },
+  {
+    year: '2020',
+    title: 'Expanding Into New Markets',
+    description:
+      'Josh App · Moj App · VuSport (~2K/month) · Slice App · Multiple Fintech & Loan apps across India',
+  },
+  {
+    year: '2021–22',
+    title: 'EdTech, Gaming & Profiles',
+    description:
+      'WhiteHat Junior · Sixer App · Dream Eleven · Snapdragon 2L+ followers · Profile management campaigns',
+  },
+  {
+    year: '2023–24',
+    title: 'Milestone — A23 Rummy',
+    description:
+      '1.25 Lakh+ reviews in ~1.2 years · Largest single campaign in Collab India history',
+  },
+  {
+    year: '2025–26',
+    title: 'Global Reach — 25+ Active',
+    description:
+      'Zilo · India Filings · Spare8 · Riffs Dubai · Kanaz India · 25+ live campaigns across India & Dubai',
+  },
+];
+
+// Why Choose Us — "We Deliver What Others Only Promise" (Page 8 of Portfolio PDF)
+export const IMPACT_HIGHLIGHTS = [
+  {
+    step: '01',
+    title: '7+ Years of Unmatched Experience',
+    description:
+      "Since 2019, personally led every campaign. 250+ brands, every industry. We didn't just enter reputation management — we mastered it.",
+  },
+  {
+    step: '02',
+    title: 'All Platforms Under One Expert Roof',
+    description:
+      'Play Store, iOS, Instagram, YouTube, Telegram, short video — one expert team handles everything seamlessly, without excuses.',
+  },
+  {
+    step: '03',
+    title: 'We Know What Brands Truly Need',
+    description:
+      'Not just numbers — real reach, real growth, real results. We understand what makes a brand grow AND sustain. Every time, on time.',
+  },
+  {
+    step: '04',
+    title: 'Multi-Industry Mastery',
+    description:
+      'Gaming, Finance, Fashion, EdTech, Short Video, Perfume — we adapt and excel in every vertical with industry-specific strategies.',
+  },
+  {
+    step: '05',
+    title: 'Scalable — Any Volume, Any Timeline',
+    description:
+      '100 reviews/day or 1.25 Lakh+ per year — our large team scales instantly. No delays. No compromises. Always delivered on time.',
+  },
+  {
+    step: '06',
+    title: 'Trusted by 250+ Brands Worldwide',
+    description:
+      'From Indian startups to Dubai luxury brands — Collab India is the trusted partner for reputation management across borders.',
+  },
+];
+
 export const GROWTH_PROCESS_STEPS = [
   {
     step: '01',
@@ -219,7 +406,7 @@ export const GROWTH_PROCESS_STEPS = [
     step: '04',
     title: 'Increase Visibility',
     description:
-      'We expand discoverability across social platforms, creators, and relevant digital touchpoints where buyers actively look.',
+      'We expand discoverability across Play Store, iOS, Instagram, YouTube, Telegram, and short video platforms.',
     icon: 'eye',
   },
   {
@@ -235,39 +422,6 @@ export const GROWTH_PROCESS_STEPS = [
     description:
       'We share concise wrap-up summaries, audience insights, and clear next-step recommendations to sustain momentum.',
     icon: 'barChart',
-  },
-];
-
-export const CLIENT_CATEGORIES = [
-  {
-    title: 'D2C Skincare & Beauty',
-    description: 'Product sampling, unboxing feedback, and authentic marketplace presence.',
-    tag: 'Industry',
-  },
-  {
-    title: 'Consumer Electronics',
-    description: 'Launch buzz, feature discovery, and creator-led product demonstrations.',
-    tag: 'Industry',
-  },
-  {
-    title: 'EdTech & Learning Apps',
-    description: 'App onboarding, rating workflows, and digital audience outreach.',
-    tag: 'Industry',
-  },
-  {
-    title: 'Food & Lifestyle Brands',
-    description: 'Trial orders, honest feedback, and organic word-of-mouth momentum.',
-    tag: 'Industry',
-  },
-  {
-    title: 'Fashion & Accessories',
-    description: 'Everyday essentials, seasonal drops, and styling collaborations.',
-    tag: 'Industry',
-  },
-  {
-    title: 'SaaS & Mobile Utilities',
-    description: 'Structured user testing feedback, store discovery, and community growth.',
-    tag: 'Industry',
   },
 ];
 
@@ -304,21 +458,21 @@ export const TASK_STATS = [
   },
   {
     id: 'campaigns',
-    value: 'XXX+',
-    label: 'Task Campaigns',
+    value: '25+',
+    label: 'Active Campaigns',
     icon: 'zap',
     color: 'from-amber-400 to-orange-500',
   },
   {
     id: 'rating',
-    value: 'X.X / 5',
-    label: 'Student Rating',
+    value: '1M+',
+    label: 'Reviews Delivered',
     icon: 'star',
     color: 'from-yellow-400 to-amber-400',
   },
   {
     id: 'genuine',
-    value: 'Verified',
+    value: 'Since 2019',
     label: 'Genuine & Transparent',
     icon: 'shield',
     color: 'from-emerald-400 to-green-500',

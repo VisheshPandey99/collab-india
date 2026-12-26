@@ -33,7 +33,7 @@ export default function Statistics({ items, note }) {
                   <p className="font-display text-lg sm:text-xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-none">
                     {stat.value}
                   </p>
-                  <p className="mt-1 text-[0.7rem] sm:text-xs font-medium text-slate-600 dark:text-slate-300 truncate">
+                  <p className="mt-1 text-[0.7rem] sm:text-xs font-medium leading-tight text-slate-600 dark:text-slate-300">
                     {stat.label}
                   </p>
                 </div>

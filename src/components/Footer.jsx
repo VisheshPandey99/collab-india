@@ -126,7 +126,7 @@ export default function Footer({ variant = 'corporate' }) {
                   <li>Brand-safe &amp; guideline-aware execution</li>
                   <li>Clear campaign briefs &amp; reporting</li>
                   <li>Authentic feedback &amp; reputation focus</li>
-                  <li>Placeholder metrics marked until verified</li>
+                  <li>Est. 2019 · India &amp; Dubai</li>
                 </>
               ) : (
                 <>
@@ -186,7 +186,7 @@ export default function Footer({ variant = 'corporate' }) {
           <p className="max-w-xl sm:text-right leading-relaxed text-slate-500 dark:text-slate-500">
             {isStudent
               ? '*FREE / ₹0* refers to eligible refundable review campaigns where upfront purchase and verification conditions apply. Community statistics shown are placeholder values pending verification.'
-              : 'Impact metrics displayed on this site are placeholder values awaiting verified company figures.'}
+              : 'Banti Kumar · Founder & CEO · Collab India · Est. 2019 · India & Dubai'}
           </p>
         </div>
       </div>

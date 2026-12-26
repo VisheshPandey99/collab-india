@@ -27,12 +27,15 @@ import { FadeInUp, HeroReveal } from '../components/MotionWrapper';
 import collabIndiaLogo from '../assets/collab-india-logo.png';
 import heroBrandGrowth from '../assets/hero-brand-growth.jpg';
 import {
+  ALL_CLIENTS_LIST,
+  CASE_STUDIES,
   CLIENT_CATEGORIES,
   COMMUNITY_LINKS,
+  FEATURED_CLIENTS,
   FOUNDER_INFO,
-  GROWTH_PROCESS_STEPS,
   IMPACT_HIGHLIGHTS,
   IMPACT_STATS,
+  JOURNEY_TIMELINE,
   SERVICES_LIST,
 } from '../data/siteData';
 
@@ -181,36 +184,36 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* SECTION 2 — ABOUT THE FOUNDER / INTRODUCTION */}
+      {/* SECTION 2 — ABOUT THE FOUNDER (BANTI KUMAR) */}
       <section id="founder" className="relative bg-white dark:bg-[#090d22] py-16 sm:py-20 scroll-mt-20 transition-colors duration-300">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <FadeInUp>
             <div className="glass-card-dark rounded-3xl p-6 sm:p-10 lg:p-12">
               <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-12">
-                {/* Tasteful portrait placeholder (no fabricated photo) */}
+                {/* Official Founder & Brand Card */}
                 <div className="lg:col-span-4 flex flex-col items-center">
                   <div className="relative flex aspect-[4/5] w-full max-w-[280px] flex-col items-center justify-center overflow-hidden rounded-3xl border border-violet-300/70 bg-gradient-to-br from-violet-100 via-white to-sky-50 dark:border-violet-400/35 dark:from-[#161c45] dark:via-[#111738] dark:to-[#1e1246] p-6 text-center shadow-lg">
-                    <span className="flex h-20 w-20 items-center justify-center rounded-2xl bg-white p-2.5 shadow-md ring-1 ring-sky-200/80 dark:ring-white/25">
+                    <span className="flex h-24 w-24 items-center justify-center rounded-full bg-white p-3 shadow-lg ring-4 ring-violet-300/60 dark:ring-violet-400/40">
                       <img
                         src={collabIndiaLogo}
                         alt="Collab India emblem"
                         className="h-full w-full object-contain"
                       />
                     </span>
-                    <div className="mt-5 inline-flex items-center gap-1.5 rounded-full bg-violet-100 text-violet-800 border border-violet-300/70 dark:bg-white/10 dark:text-violet-200 dark:border-white/15 px-3 py-1 text-[0.7rem] font-semibold">
+                    <div className="mt-5 inline-flex items-center gap-1.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-300/80 dark:bg-emerald-500/15 dark:text-[#5ef27f] dark:border-emerald-400/30 px-3 py-1 text-[0.7rem] font-bold uppercase tracking-wider">
                       <UserRound className="h-3.5 w-3.5" />
-                      <span>Founder Portrait Slot</span>
+                      <span>Founder &amp; CEO</span>
                     </div>
-                    <p className="mt-3 font-display text-base font-bold text-slate-900 dark:text-white">
+                    <p className="mt-3 font-display text-2xl font-extrabold text-slate-900 dark:text-white">
                       {FOUNDER_INFO.name}
                     </p>
-                    <p className="mt-0.5 text-xs font-medium text-slate-500 dark:text-slate-400">
-                      {FOUNDER_INFO.role}
+                    <p className="mt-1 text-xs font-medium text-slate-500 dark:text-slate-400">
+                      {FOUNDER_INFO.meta}
                     </p>
                   </div>
                 </div>
 
-                {/* Founder story */}
+                {/* Founder story & What Sets Him Apart */}
                 <div className="lg:col-span-8">
                   <span className="inline-flex items-center gap-1.5 rounded-full border border-violet-300/80 bg-violet-100 text-violet-800 dark:border-violet-400/35 dark:bg-violet-500/18 dark:text-violet-200 px-3.5 py-1 text-xs font-semibold">
                     <Award className="h-3.5 w-3.5 text-emerald-600 dark:text-[#5ef27f]" />
@@ -218,7 +221,8 @@ export default function HomePage() {
                   </span>
 
                   <h2 className="mt-4 font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold leading-tight text-[#140e2e] dark:text-white">
-                    {FOUNDER_INFO.headline}
+                    {FOUNDER_INFO.name} —{' '}
+                    <span className="text-[#16a34a] dark:text-[#5ef27f]">Est. 2019</span>
                   </h2>
 
                   <p className="mt-4 text-sm sm:text-base leading-relaxed text-slate-600 dark:text-slate-300">
@@ -227,20 +231,22 @@ export default function HomePage() {
                   <p className="mt-3 text-sm sm:text-base leading-relaxed text-slate-600 dark:text-slate-300">
                     {FOUNDER_INFO.vision}
                   </p>
-                  <p className="mt-3 text-sm sm:text-base leading-relaxed text-slate-600 dark:text-slate-300">
-                    {FOUNDER_INFO.approach}
-                  </p>
 
-                  <div className="mt-6 flex flex-wrap gap-2.5 pt-5 border-t border-violet-200/70 dark:border-white/10">
-                    {FOUNDER_INFO.pillars.map((pillar) => (
-                      <span
-                        key={pillar}
-                        className="inline-flex items-center gap-2 rounded-full border border-emerald-300/80 bg-emerald-50 text-emerald-800 dark:border-emerald-400/30 dark:bg-emerald-500/12 dark:text-[#5ef27f] px-3.5 py-1.5 text-xs font-semibold"
-                      >
-                        <CheckCircle2 className="h-3.5 w-3.5 shrink-0" />
-                        <span>{pillar}</span>
-                      </span>
-                    ))}
+                  <div className="mt-6 pt-5 border-t border-violet-200/70 dark:border-white/10">
+                    <p className="mb-3 text-xs font-bold uppercase tracking-wider text-violet-700 dark:text-violet-300">
+                      What Sets Him Apart
+                    </p>
+                    <ul className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+                      {FOUNDER_INFO.pillars.map((pillar) => (
+                        <li
+                          key={pillar}
+                          className="flex items-start gap-2.5 text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-200"
+                        >
+                          <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600 dark:text-[#5ef27f]" />
+                          <span>{pillar}</span>
+                        </li>
+                      ))}
+                    </ul>
                   </div>
                 </div>
               </div>
@@ -249,7 +255,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* SECTION 3 — OUR IMPACT / WORK DONE SO FAR */}
+      {/* SECTION 3 — OUR IMPACT & 250+ BRANDS SERVED */}
       <section
         id="impact"
         className="relative bg-gradient-to-b from-[#f6f5ff] to-[#eeecfd] dark:from-[#0b1029] dark:to-[#080b1f] py-16 sm:py-20 border-t border-violet-200/70 dark:border-white/[0.06] scroll-mt-20 transition-colors duration-300"
@@ -258,41 +264,59 @@ export default function HomePage() {
           <FadeInUp>
             <SectionHeading
               theme="auto"
-              badge="Our Impact"
+              badge="Our Impact · Since 2019"
               title="Work Done"
               highlight="So Far"
-              subtitle="A snapshot of the brand collaborations, reputation initiatives, and growth campaigns managed by Collab India."
+              subtitle="Reputation management experts delivering verified reviews, app growth, and social engagement across India & Dubai."
             />
           </FadeInUp>
 
           <div className="mt-10 mx-auto max-w-5xl">
-            <Statistics
-              items={IMPACT_STATS}
-              note="*Placeholder metrics shown until verified company figures are provided."
-            />
+            <Statistics items={IMPACT_STATS} />
           </div>
 
-          <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {IMPACT_HIGHLIGHTS.map((item, idx) => (
-              <FadeInUp key={item.title} delay={idx * 0.05}>
-                <div className="glass-card-dark flex h-full flex-col rounded-2xl p-5">
-                  <span className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-violet-100 text-emerald-700 dark:bg-violet-500/20 dark:text-[#5ef27f]">
-                    <Building2 className="h-4 w-4" />
+          {/* 250+ Brands We Have Proudly Served */}
+          <FadeInUp delay={0.06} className="mt-12">
+            <div className="text-center mb-6">
+              <p className="text-xs font-bold uppercase tracking-wider text-violet-700 dark:text-violet-300">
+                Our Clients
+              </p>
+              <h3 className="mt-1 font-display text-xl sm:text-2xl font-extrabold text-[#140e2e] dark:text-white">
+                250+ Brands We Have Proudly Served
+              </h3>
+            </div>
+
+            <div className="grid grid-cols-2 gap-3.5 sm:grid-cols-3 lg:grid-cols-6">
+              {FEATURED_CLIENTS.map((client) => (
+                <div
+                  key={client.name}
+                  className="glass-card-dark flex flex-col items-center justify-center rounded-2xl px-4 py-5 text-center transition hover:-translate-y-0.5 hover:border-violet-400/55"
+                >
+                  <span className="font-display text-sm sm:text-base font-extrabold text-slate-900 dark:text-white">
+                    {client.name}
                   </span>
-                  <h3 className="mt-3.5 font-display text-sm sm:text-base font-bold text-slate-900 dark:text-white">
-                    {item.title}
-                  </h3>
-                  <p className="mt-1.5 text-xs sm:text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-                    {item.description}
-                  </p>
+                  <span className="mt-1.5 rounded-full bg-violet-100 text-violet-800 dark:bg-violet-500/20 dark:text-violet-200 px-2.5 py-0.5 text-[0.65rem] font-semibold">
+                    {client.category}
+                  </span>
                 </div>
-              </FadeInUp>
-            ))}
-          </div>
+              ))}
+            </div>
+
+            <div className="mt-5 flex flex-wrap items-center justify-center gap-2">
+              {ALL_CLIENTS_LIST.map((brand) => (
+                <span
+                  key={brand}
+                  className="rounded-full border border-violet-200/80 bg-white/85 px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/[0.05] dark:text-slate-300"
+                >
+                  {brand}
+                </span>
+              ))}
+            </div>
+          </FadeInUp>
         </div>
       </section>
 
-      {/* SECTION 4 — CLIENT SERVICES */}
+      {/* SECTION 4 — CLIENT SERVICES (WHAT WE DELIVER) */}
       <section
         id="client-services"
         className="relative bg-white dark:bg-[#090d22] py-16 sm:py-20 border-t border-violet-200/70 dark:border-white/[0.06] scroll-mt-20 transition-colors duration-300"
@@ -302,9 +326,9 @@ export default function HomePage() {
             <SectionHeading
               theme="auto"
               badge="Client Services"
-              title="Services Offered to"
-              highlight="Our Clients"
-              subtitle="Focused, brand-safe solutions built to strengthen reputation, grow visibility, and support measurable campaign execution."
+              title="What We Deliver —"
+              highlight="Across Every Platform"
+              subtitle="Full-stack app reputation, ASO installs, social media growth, user acquisition, and influencer campaigns under one roof."
             />
           </FadeInUp>
 
@@ -314,6 +338,69 @@ export default function HomePage() {
                 <ServiceCard service={service} onLearnMore={setSelectedService} />
               </FadeInUp>
             ))}
+          </div>
+
+          {/* Real Case Studies — Before & After */}
+          <div className="mt-16 pt-14 border-t border-violet-200/70 dark:border-white/10">
+            <FadeInUp>
+              <SectionHeading
+                theme="auto"
+                badge="Case Studies"
+                title="Real Campaigns. Real Results."
+                highlight="Before & After"
+                subtitle="Documented rating and review transformations from our official client portfolio."
+              />
+            </FadeInUp>
+
+            <div className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-2">
+              {CASE_STUDIES.map((cs, idx) => (
+                <FadeInUp key={cs.brand} delay={idx * 0.06}>
+                  <div className="glass-card-purple rounded-3xl p-6 sm:p-7 h-full flex flex-col">
+                    <div className="flex items-center justify-between gap-3">
+                      <div>
+                        <h3 className="font-display text-xl font-extrabold text-slate-900 dark:text-white">
+                          {cs.brand}
+                        </h3>
+                        <p className="text-xs font-semibold text-violet-700 dark:text-violet-300">
+                          {cs.category}
+                        </p>
+                      </div>
+                      <span className="rounded-full bg-emerald-100 text-emerald-800 border border-emerald-300 dark:bg-emerald-500/15 dark:text-[#5ef27f] dark:border-emerald-400/30 px-3 py-1 text-xs font-bold">
+                        {cs.summary}
+                      </span>
+                    </div>
+
+                    <div className="mt-5 grid grid-cols-[1fr_auto_1fr] items-center gap-3">
+                      <div className="rounded-2xl border border-amber-300/60 bg-amber-50/70 dark:border-amber-400/30 dark:bg-amber-500/10 p-3.5 text-center">
+                        <p className="text-[0.65rem] font-bold uppercase tracking-wider text-amber-700 dark:text-amber-300">
+                          Before
+                        </p>
+                        <p className="mt-1 font-display text-lg font-extrabold text-slate-900 dark:text-white">
+                          {cs.beforeRating}
+                        </p>
+                        <p className="text-xs text-slate-600 dark:text-slate-300">
+                          {cs.beforeReviews}
+                        </p>
+                      </div>
+
+                      <ArrowRight className="h-5 w-5 text-emerald-600 dark:text-[#5ef27f] shrink-0" strokeWidth={2.5} />
+
+                      <div className="rounded-2xl border border-emerald-300/80 bg-emerald-50/80 dark:border-emerald-400/40 dark:bg-emerald-500/15 p-3.5 text-center">
+                        <p className="text-[0.65rem] font-bold uppercase tracking-wider text-emerald-700 dark:text-[#5ef27f]">
+                          After
+                        </p>
+                        <p className="mt-1 font-display text-lg font-extrabold text-slate-900 dark:text-white">
+                          {cs.afterRating}
+                        </p>
+                        <p className="text-xs text-slate-600 dark:text-slate-300">
+                          {cs.afterReviews}
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </FadeInUp>
+              ))}
+            </div>
           </div>
 
           <FadeInUp delay={0.1}>
@@ -331,72 +418,107 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* SECTION 5 — OUR SERVICES / HOW WE HELP BRANDS GROW */}
+      {/* SECTION 5 — INDUSTRIES, 7-YEAR JOURNEY & WHY CHOOSE US */}
       <section
         id="our-services"
         className="relative bg-gradient-to-b from-[#f6f5ff] to-[#eeecfd] dark:from-[#0b1029] dark:via-[#101638] dark:to-[#080b1f] py-16 sm:py-20 border-t border-violet-200/70 dark:border-white/[0.06] scroll-mt-20 transition-colors duration-300"
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          {/* Industries We Have Mastered */}
           <FadeInUp>
             <SectionHeading
               theme="auto"
-              badge="Our Services & Methodology"
-              title="How We Help"
-              highlight="Brands Grow"
-              subtitle="Our structured six-stage capability framework turns business goals into consistent visibility, stronger trust, and measurable momentum."
+              badge="Our Expertise"
+              title="Industries We Have"
+              highlight="Mastered"
+              subtitle="Specialized reputation management and growth strategies across India & Dubai's most competitive verticals."
             />
           </FadeInUp>
 
           <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {GROWTH_PROCESS_STEPS.map((step, idx) => {
-              const Icon = processIconMap[step.icon] || Compass;
-              return (
-                <FadeInUp key={step.step} delay={idx * 0.05}>
-                  <div className="glass-card-dark flex h-full flex-col rounded-2xl p-6">
-                    <div className="flex items-center justify-between">
-                      <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-violet-100 text-emerald-700 ring-1 ring-violet-300/60 dark:bg-violet-500/25 dark:text-[#5ef27f] dark:ring-violet-300/30">
-                        <Icon className="h-5 w-5" strokeWidth={2.2} />
-                      </span>
-                      <span className="font-display text-2xl font-extrabold text-violet-900/15 dark:text-white/20">
-                        {step.step}
-                      </span>
-                    </div>
-                    <h3 className="mt-4 font-display text-lg font-bold text-slate-900 dark:text-white leading-snug">
-                      {step.title}
-                    </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-                      {step.description}
-                    </p>
+            {CLIENT_CATEGORIES.map((category, idx) => (
+              <FadeInUp key={category.title} delay={idx * 0.05}>
+                <div className="glass-card-dark flex h-full flex-col rounded-2xl p-6 transition hover:border-violet-400/60">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="inline-flex rounded-full bg-violet-100 text-violet-800 dark:bg-violet-500/20 dark:text-violet-200 px-2.5 py-0.5 text-[0.68rem] font-bold uppercase tracking-wider">
+                      {category.tag}
+                    </span>
+                    <span className="font-display text-xl font-extrabold text-violet-900/20 dark:text-white/20">
+                      {category.step}
+                    </span>
                   </div>
-                </FadeInUp>
-              );
-            })}
+                  <h3 className="mt-3.5 font-display text-lg font-bold text-slate-900 dark:text-white">
+                    {category.title}
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                    {category.description}
+                  </p>
+                </div>
+              </FadeInUp>
+            ))}
           </div>
 
-          {/* Industries We Support */}
-          <div className="mt-14 pt-12 border-t border-violet-200/70 dark:border-white/10">
+          {/* 7 Years of Excellence Timeline (2019 → 2026) */}
+          <div className="mt-16 pt-14 border-t border-violet-200/70 dark:border-white/10">
             <FadeInUp>
               <SectionHeading
                 theme="auto"
-                title="Industries We"
-                highlight="Support"
-                subtitle="Tailored brand growth and reputation execution across consumer and digital categories."
-                className="[&_h2]:text-2xl [&_p]:text-sm"
+                badge="Our Journey"
+                title="7 Years of Excellence"
+                highlight="2019 → 2026"
+                subtitle="Key milestones that shaped Collab India from first clients to 25+ active campaigns across India & Dubai."
               />
             </FadeInUp>
 
-            <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {CLIENT_CATEGORIES.map((category, idx) => (
-                <FadeInUp key={category.title} delay={idx * 0.04}>
-                  <div className="rounded-2xl border border-violet-200/80 bg-white/85 dark:border-white/10 dark:bg-[#0d122f]/75 p-5 transition hover:border-violet-400/60">
-                    <span className="inline-flex rounded-full bg-violet-100 text-violet-800 dark:bg-violet-500/18 dark:text-violet-200 px-2.5 py-0.5 text-[0.68rem] font-semibold">
-                      {category.tag}
+            <div className="mt-10 mx-auto max-w-4xl space-y-4">
+              {JOURNEY_TIMELINE.map((item, idx) => (
+                <FadeInUp key={item.year} delay={idx * 0.05}>
+                  <div className="glass-card-dark flex flex-col gap-3 rounded-2xl p-5 sm:flex-row sm:items-center sm:gap-6">
+                    <span className="w-fit shrink-0 rounded-xl bg-gradient-to-r from-[#7026C9] to-[#8b5cf6] px-4 py-1.5 font-display text-sm font-extrabold text-white shadow-md">
+                      {item.year}
                     </span>
-                    <h3 className="mt-3 font-display text-base font-bold text-slate-900 dark:text-white">
-                      {category.title}
+                    <div className="min-w-0">
+                      <h3 className="font-display text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+                        {item.title}
+                      </h3>
+                      <p className="mt-1 text-xs sm:text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                        {item.description}
+                      </p>
+                    </div>
+                  </div>
+                </FadeInUp>
+              ))}
+            </div>
+          </div>
+
+          {/* Why Choose Us */}
+          <div className="mt-16 pt-14 border-t border-violet-200/70 dark:border-white/10">
+            <FadeInUp>
+              <SectionHeading
+                theme="auto"
+                badge="Why Choose Us"
+                title="We Deliver What"
+                highlight="Others Only Promise"
+              />
+            </FadeInUp>
+
+            <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {IMPACT_HIGHLIGHTS.map((item, idx) => (
+                <FadeInUp key={item.title} delay={idx * 0.05}>
+                  <div className="glass-card-dark flex h-full flex-col rounded-2xl p-6">
+                    <div className="flex items-center justify-between">
+                      <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-violet-100 text-emerald-700 dark:bg-violet-500/20 dark:text-[#5ef27f]">
+                        <Building2 className="h-4.5 w-4.5" />
+                      </span>
+                      <span className="font-display text-xl font-extrabold text-violet-900/20 dark:text-white/20">
+                        {item.step}
+                      </span>
+                    </div>
+                    <h3 className="mt-4 font-display text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+                      {item.title}
                     </h3>
-                    <p className="mt-1 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
-                      {category.description}
+                    <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                      {item.description}
                     </p>
                   </div>
                 </FadeInUp>

@@ -3,6 +3,7 @@ import { Routes, Route, Navigate, Outlet } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
+import MetaPixelTracker from './components/MetaPixelTracker';
 import HomePage from './pages/HomePage';
 import TaskCommunityPage from './pages/TaskCommunityPage';
 import FreeProductsPage from './pages/FreeProductsPage';
@@ -36,6 +37,7 @@ export default function App() {
   return (
     <>
       <ScrollToTop />
+      <MetaPixelTracker />
       <Routes>
         {/* Main Corporate Website */}
         <Route element={<CorporateLayout />}>

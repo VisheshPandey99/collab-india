@@ -69,6 +69,9 @@ export default function HomePage() {
   const handleSubmit = (e) => {
     e.preventDefault();
     if (!formState.name.trim() || !formState.email.trim() || !formState.message.trim()) return;
+    if (typeof window !== 'undefined' && typeof window.fbq === 'function') {
+      window.fbq('track', 'Lead', { content_name: formState.service });
+    }
     setSubmitted(true);
   };
 

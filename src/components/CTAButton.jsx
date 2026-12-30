@@ -119,9 +119,20 @@ export default function CTAButton({
     );
   }
 
+  const trackSocialClick = () => {
+    if (
+      (variant === 'telegram' || variant === 'whatsapp' || variant === 'youtube') &&
+      typeof window !== 'undefined' &&
+      typeof window.fbq === 'function'
+    ) {
+      window.fbq('track', 'Contact', { channel: variant });
+    }
+  };
+
   return (
     <a
       href={href}
+      onClick={trackSocialClick}
       target={isExternal ? '_blank' : undefined}
       rel={isExternal ? 'noopener noreferrer' : undefined}
       className={classes}

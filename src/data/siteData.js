@@ -3,8 +3,8 @@
 export const COMMUNITY_LINKS = {
   telegram: 'https://t.me/collabindia',
   youtube: 'https://youtu.be/LrbLeQM0NZo',
-  whatsapp: 'https://wa.me/917520462390',
-  whatsappDisplay: '+91 75204 62390',
+  whatsapp: 'https://wa.me/919470032428',
+  whatsappDisplay: '+91 94700 32428',
   email: 'collabindia.in01@gmail.com',
 };
 

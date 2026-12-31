@@ -20,7 +20,7 @@ export default function FAQAccordion({ items, theme = 'auto' }) {
                   : 'border-violet-200/80 bg-white/80 hover:bg-white'
                 : isOpen
                   ? 'border-violet-400 bg-white shadow-md shadow-violet-900/10 dark:border-violet-400/50 dark:bg-[#12183a]/95 dark:shadow-lg dark:shadow-violet-950/40'
-                  : 'border-violet-200/80 bg-white/85 hover:bg-white hover:border-violet-300 dark:border-white/10 dark:bg-[#0d122e]/75 dark:hover:border-violet-400/30'
+                  : 'border-violet-200/80 bg-white/85 hover:bg-white hover:border-violet-300 dark:border-white/10 dark:bg-[#0d122e]/75 dark:hover:bg-transparent dark:hover:border-violet-400/40'
             }`}
           >
             <button
